@@ -2,7 +2,7 @@
 
 ## About Me
 - Name: Quang Nguyen Hao
-- Class: Lớp của bạn
+- Class: C2607L
 
 ## What I Learned
 - What is VCS?
